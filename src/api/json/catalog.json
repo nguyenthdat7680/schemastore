@@ -8228,7 +8228,6 @@
       "description": "Statistical Data and Metadata eXchange (ISO 17369) metadata message",
       "url": "https://json.sdmx.org/2.1/sdmx-json-metadata-schema.json",
       "versions": {
-        "1.0": "https://json.sdmx.org/1.0/sdmx-json-metadata-schema.json",
         "2.0.0": "https://json.sdmx.org/2.0.0/sdmx-json-metadata-schema.json",
         "2.1": "https://json.sdmx.org/2.1/sdmx-json-metadata-schema.json"
       }
